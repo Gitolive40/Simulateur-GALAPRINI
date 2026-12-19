@@ -289,7 +289,7 @@ table.dt td.calc { color: var(--muted); font-style: italic; }
   <section class="panel detail" aria-labelledby="t-detail">
     <h2 id="t-detail">Budget détaillé 2026-2027 par compte</h2>
     <div class="detail-head">
-      <p class="hint">Les montants de la colonne « Simulation » sont modifiables : cliquez sur un montant pour le changer, les totaux et le résultat se recalculent. Les lignes en italique sont calculées par les réglages (PPV, chèques cadeaux, reclassements). Les lignes surlignées s'écartent du BP à valider (réglages ou saisie). Colonne « Réalisé N-1 » : compte de résultat 2025-2026 (BasiCompta, 23/11/2026), réparti sur les comptes du budget à l'aide de l'analytique ; l'écart compare la simulation au réalisé.</p>
+      <p class="hint">Les montants de la colonne « Simulation » sont modifiables : cliquez sur un montant pour le changer, les totaux et le résultat se recalculent. Les lignes en italique sont calculées par les réglages (PPV, chèques cadeaux, reclassements). Les lignes surlignées s'écartent du BP à valider (réglages ou saisie). Colonne « Réalisé N-1 » : réalisé 2025-2026 d'après le suivi par action BasiCompta du 19/12/2026, réparti sur les comptes du budget ; l'écart compare la simulation au réalisé.</p>
       <button type="button" id="reset-man">Rétablir les montants du BP</button>
     </div>
     <div class="detail-grid">
@@ -489,7 +489,7 @@ table.dt td.calc { color: var(--muted); font-style: italic; }
         { k: "c641c", l: "641 – Chèques cadeaux", b: 0, calc: true, dyn: function (c) { return c.cc; } },
         { k: "c641gb", l: "641 – Reclassement de Gaëlle B. (salaire brut)", b: 0, calc: true, dyn: function (c) { return c.gbBrut; } },
         { k: "c641gr", l: "641 – Reclassement de Gaëlle R. (salaire brut)", b: 0, calc: true, dyn: function (c) { return c.grBrut; } },
-        { k: "c645b", n1: 67212.17, l: "645 – Charges sociales de base", b: 63000 - PREV8 },
+        { k: "c645b", n1: 66891.77, l: "645 – Charges sociales de base", b: 63000 - PREV8 },
         { k: "c645r", l: "645 – Charges sur reclassements", b: 0, calc: true, dyn: function (c) { return c.gbCh + c.grCh; } },
         { k: "c645p", l: "645 – Prévoyance cadre", b: 0, calc: true, dyn: function (c) { return c.gbPrev; } },
         { k: "c647", n1: 7998.2, l: "647 – Titres-restaurant, frais de formation et déplacements", b: 7000 },
@@ -501,15 +501,15 @@ table.dt td.calc { color: var(--muted); font-style: italic; }
     ],
     pr: [
       ["70 – Ventes et prestations", [
-        { k: "p706s", n1: 11955, l: "706 – Scolaires", b: 24000 }, { k: "p706c", l: "706 – Crèche", b: 1400 }, { k: "p706h", n1: 3100, l: "706 – Hôpital", b: 3500 },
-        { k: "p706st", n1: 41711.18, l: "706 – Stages", b: 45000 }, { k: "p706p", n1: 20849, l: "706 – Prestations", b: 10000 }, { k: "p706b", n1: 14297.17, l: "706 – Billetterie", b: 12000 },
-        { k: "p707", n1: 7422.34, l: "707 – Vente de marchandises", b: 8000 }, { k: "p708", n1: 318.29, l: "708 – Produits des activités annexes", b: 500 }]],
+        { k: "p706s", n1: 17955, l: "706 – Scolaires", b: 24000 }, { k: "p706c", l: "706 – Crèche", b: 1400 }, { k: "p706h", l: "706 – Hôpital", b: 3500 },
+        { k: "p706st", n1: 39431.18, l: "706 – Stages", b: 45000 }, { k: "p706p", n1: 17949, l: "706 – Prestations", b: 10000 }, { k: "p706b", n1: 14297.17, l: "706 – Billetterie", b: 12000 },
+        { k: "p707", n1: 7432.34, l: "707 – Vente de marchandises", b: 8000 }, { k: "p708", n1: 318.29, l: "708 – Produits des activités annexes", b: 500 }]],
       ["74 – Subventions d'exploitation", [
         { k: "p754", n1: 210, l: "754 – Mécénat, dons", b: 0 },
         { k: "p74c", n1: 4000, l: "74 – Commune", b: 4000 }, { k: "p74cc", n1: 10000, l: "74 – Communauté de communes", b: 10000 }, { k: "p74d", l: "74 – Département", b: 0 }]],
       ["75 – Autres produits de gestion courante", [
-        { k: "p758", n1: 119836.2, l: "758 – Participations des adhérents", b: 120000 }, { k: "p756", n1: 10264.2, l: "756 – Licences remboursées par les adhérents", b: 10000 },
-        { k: "p756c", n1: 234.9, l: "756 – Cotisations des adhérents", b: 0 }]],
+        { k: "p758", n1: 127861.53, l: "758 – Participations des adhérents", b: 120000 }, { k: "p756", n1: 52.6, l: "756 – Licences remboursées par les adhérents", b: 10000 },
+        { k: "p756c", n1: 4942.3, l: "756 – Cotisations des adhérents", b: 0 }]],
       ["76 – Produits financiers", [
         { k: "p76", n1: 3289.11, l: "76 – Intérêts des placements", b: 3000 }]],
       ["77 – Produits exceptionnels", [
@@ -524,7 +524,7 @@ table.dt td.calc { color: var(--muted); font-style: italic; }
   function valOf(l, c) { return baseOf(l) + (l.dyn ? l.dyn(c) : 0); }
   function bpOf(l) { return l.b + (l.dyn ? l.dyn(cBP) : 0); }
   function n1Of(l) { return l.n1 || 0; }
-  var N1_RES = -4214.77;
+  var N1_RES = -3643.24;
   function adj(side) {
     var t = 0;
     LINES[side].forEach(function (g) { g[1].forEach(function (l) { t += baseOf(l) - l.b; }); });
